@@ -1,0 +1,15 @@
+# Backup e file temporanei di AnyLogic
+*.bak
+*.tmp
+*.log
+*.lck
+
+# Output di esecuzioni ed export
+output/
+exported/
+*.jar
+
+# File di sistema Windows
+Thumbs.db
+desktop.ini
+
